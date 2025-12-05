@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digitalisasi PT.JKL</title>
+</head>
+<body>
+    <h1>Form Submit Data Pengajuan</h1>
+
+    <form id="formPengajuan" action="submit.php">
+        <div id="dataKonsumen">
+            <h3>Data Konsumen</h3>
+            <table>
+                <tr>
+                    <td>
+                        <label for="nama">Nama</label>
+                    </td>
+                    <td>
+                        <input type="text" name="nama" id="nama">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="nik">NIK</label>
+                    </td>
+                    <td>
+                        <input type="number" name="nik" id="nik">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tl">Tanggal Lahir</label>
+                    </td>
+                    <td>
+                        <input type="date" name="tl" id="tl">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="perkawinan">Status Perkawinan</label>
+                    </td>
+                    <td>
+                        <label>
+                            <input type="radio" name="perkawinan" value="Belum Menikah"> Belum Menikah
+                        </label>
+                        <label>
+                            <input type="radio" name="perkawinan" value="Menikah"> Menikah
+                        </label>
+                        <label>
+                            <input type="radio" name="perkawinan" value="Cerai"> Cerai
+                        </label>
+                    </td>
+                </tr>
+            </table>
+    
+        </div>
+    
+        <div id="dataKendaraan">
+            <h3>Data Kendaraan</h3>
+            <table>
+                <tr>
+                    <td>
+                        <label for="dealer">Dealer</label>
+                    </td>
+                    <td>
+                        <input type="text" name="dealer" id="dealer">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="merk">Merk Kendaraan</label>
+                    </td>
+                    <td>
+                        <input type="text" name="merk" id="merk">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="model">Model Kendaraan</label>
+                    </td>
+                    <td>
+                        <input type="text" name="model" id="model">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tipe">Tipe Kendaraan</label>
+                    </td>
+                    <td>
+                        <input type="text" name="tipe" id="tipe">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="warna">Warna Kendaraan</label>
+                    </td>
+                    <td>
+                        <input type="text" name="warna" id="warna">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="harga">Harga Kendaraan</label>
+                    </td>
+                    <td>
+                        <input type="number" min="0" name="harga" id="harga">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    
+        <div id="dataPinjaman">
+            <h3>Data Pinjaman</h3>
+            <table>
+                <tr>
+                    <td>
+                        <label for="asuransi">Asuransi</label>
+                    </td>
+                    <td>
+                        <input type="number" name="asuransi" id="asuransi">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="dp">Down Payment</label>
+                    </td>
+                    <td>
+                        <input type="number" name="dp" id="dp">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="kredit">Lama Kredit (Bulan)</label>
+                    </td>
+                    <td>
+                        <input type="number" name="kredit" id="kredit">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="angsuran">Angsuran / Bulan</label>
+                    </td>
+                    <td>
+                        <input type="number" name="angsuran" id="angsuran">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+
+    <div id="submit">
+        <input type="submit" name="submit" id="submit">
+    </div>
+</body>
+</html>
